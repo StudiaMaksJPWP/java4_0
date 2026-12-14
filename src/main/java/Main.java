@@ -21,9 +21,14 @@ class Main {
           case "1":
             System.out.print("Podaj imię: ");
             String name = scanner.nextLine();
+            System.out.print("Podaj nazwisko: ");
+            String surname = scanner.nextLine();
             System.out.print("Podaj wiek: ");
             int age = Integer.parseInt(scanner.nextLine());
-            s.addStudent(new Student(name, age));
+            System.out.print("Podaj datę urodzenia (RRRR-MM-DD): ");
+            String birthDate = scanner.nextLine();
+
+            s.addStudent(new Student(name, surname, age, birthDate));
             System.out.println("Student zapisany w bazie.");
             break;
 
